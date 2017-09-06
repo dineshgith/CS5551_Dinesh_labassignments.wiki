@@ -12,6 +12,24 @@
 
 ### Application: Traffic Target (make a better way)
 
+**Wire frame Designs:**
+
+Main page:
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.2/Documentation/Wireframe_Main.jpg)
+
+Login page:
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.2/Documentation/Wireframe_Login.jpg)
+
+Register page:
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.2/Documentation/Wireframe_Register.jpg)
+
+Home page:
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.2/Documentation/Wireframe_Home.jpg)
+
 **1. Creating a Login screen:**
 
 I used BootStrap for finding some good designs. The login page has provision for typing the Username, Password. It is built with three Highlighting buttons with separate functions. See the image below for the login screen layout.
