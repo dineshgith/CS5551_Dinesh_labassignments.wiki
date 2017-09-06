@@ -14,19 +14,19 @@
 
 **Wire frame Designs:**
 
-Main page:
+_**Main page:**_
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.2/Documentation/Wireframe_Main.jpg)
 
-Login page:
+_**Login page:**_
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.2/Documentation/Wireframe_Login.jpg)
 
-Register page:
+_**Register page:**_
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.2/Documentation/Wireframe_Register.jpg)
 
-Home page:
+_**Home page:**_
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.2/Documentation/Wireframe_Home.jpg)
 
