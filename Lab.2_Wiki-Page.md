@@ -16,11 +16,11 @@
 
 I used BootStrap for finding some good designs. The login page has provision for typing the Username, Password. It is built with three Highlighting buttons with separate functions. See the image below for the login screen layout.
 
-Signin- For navigating to Home screen
+_Signin-_ For navigating to Home screen
 
-SigUp- For registering as a new User
+_SigUp-_ For registering as a new User
 
-Main- Navigating back to the Main screen 
+_Main-_ Navigating back to the Main screen 
 
 SS1
 
@@ -35,6 +35,8 @@ The Register page is built with provision to input the data for registering as a
 SS3
 
 **3. Creating the Home page:**  
+
+It is the core element for the application all the logical operations and functions are performed here. The Home page displays a geographical map and Search box with auto complete feature. I used Google Maps API for getting this worked. This auto complete feature will drop the suggestions as we try to hit some place name in the search box. 
  
 
 
