@@ -28,7 +28,7 @@ Mouse hover: The page has a special event handling feature for the login contain
 
 _**Screen Shot for Hover event:**_
 
-**2. Creating the Register page:** 
+**2. Creating the Registration page:** 
 
 The Register page is built with provision to input the data for registering as a new User. The user can submit all the information by On-click Register button. The On-click Login button on the bottom will redirect us to the login page. See the image below showing the layout of the Register page.
 
