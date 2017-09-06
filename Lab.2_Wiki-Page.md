@@ -36,11 +36,11 @@ _**Screen Shot for Register page:**_
 
 **3. Creating the Home page:**  
 
-It is the core element for the application all the logical operations and functions are performed here. The Home page displays a geographical map and Search box with auto complete feature. I used Google Maps API for getting this worked. This auto complete feature will drop the suggestions as we try to hit some location name in the search box. See the results in the image below when we tried to search 'San Jose'.
+It is the core element for the application all the logical operations and functions are performed here. The Home page displays a geographical map and Search box with auto complete feature. I used Google Maps API for getting this worked. This auto complete feature will drop the suggestions as we try to hit some location name in the search box. See the results in the image below when we tried to search 'Charlotte'.
 
 _**Screen Shot for Home page:**_
 
-Now the Traffic layer JavaScript will take the input as the location name that we searched earlier for finding the traffic results, I used MapQuest Traffic API for working on this layer. This layer also displays small icons/signs for better describing the traffic results in the targeted location. See the image below showing the traffic results in our location(San Jose).
+Now the Traffic layer JavaScript will take the input as the location name that we searched earlier for finding the traffic results, I used MapQuest Traffic API for working on this layer. This layer also displays small icons/signs for better describing the traffic results in the targeted location. See the image below showing the traffic results in our location(Charlotte).
 
 _**Screen Shot for Traffic layer and results:**_
 
