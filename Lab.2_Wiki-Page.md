@@ -4,7 +4,7 @@
 
 **Name & Class ID:** Dinesh Tirumandyam #39 
 
-**Subject:** Create an Application with UI for mapping the location and know Traffic Information.
+**Subject:** Create an Application with UI for mapping the location and get Traffic Information.
 
 **Features:** Auto Complete option for searching the Place, Provides information regarding Constructions, Incidents, Congestion, Events.
 
