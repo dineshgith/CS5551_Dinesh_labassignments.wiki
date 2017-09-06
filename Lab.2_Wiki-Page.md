@@ -80,13 +80,9 @@ _**Screen Shot for Main page:**_
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.2/Documentation/main.JPG)
 
-**Note:** All the Source code related to each phase of the assignment is uploaded to the Source folder:
+**Note:** All the Source code related to each phase of the assignment is uploaded to the Source folder on Git Hub
 
-
-
-All the screenshots used in the Documentation are uploaded to the Documentation folder:
-
-
+All the screenshots used in the Documentation are uploaded to the Documentation folder on Git Hub
 
 _**5. Code Quality:**_
 
