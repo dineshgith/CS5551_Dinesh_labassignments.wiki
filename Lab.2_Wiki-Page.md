@@ -14,9 +14,12 @@
 
 **1. Creating a Login screen:**
 
-I used BootStrap for finding some good designs. The login page has provision for typing the Username, Password. It is built with three buttons with separate functions.
+I used BootStrap for finding some good designs. The login page has provision for typing the Username, Password. It is built with three Highlight buttons with separate functions. See the image for the layout
+
 Signin- For navigating to Home screen
+
 SigUp- For registering as a new User
+
 Main- Navigating back to the Main screen 
  
 
