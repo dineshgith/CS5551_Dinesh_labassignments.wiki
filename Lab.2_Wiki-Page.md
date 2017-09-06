@@ -44,7 +44,7 @@ Now the Traffic layer JavaScript will take the input as the location name that w
 
 _**Screen Shot for Traffic layer and results:**_
 
-**5. Creating the Main page:**
+**4. Creating the Main page:**
 
 The Main page will highlight the website name 'Traffic Target' and displays the website content like Account- On-click this will navigate to the login page. See the image below for the Main page layout.
 
@@ -53,6 +53,13 @@ _**Screen Shot for Main page:**_
 **Note:** All the Source code related to each phase of the assignment is uploaded to the Source folder:
 
 All the screenshots used in the Documentation are uploaded to the Documentation folder:
+
+_**5. Code Quality:**_
+
+Finally the code quality is tested using the JSLint and the reports showing the test results are populated below.
+
+_**Screen Shots showing the test results:**_ 
+
  
 
 
