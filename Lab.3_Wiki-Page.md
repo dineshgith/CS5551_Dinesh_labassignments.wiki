@@ -10,7 +10,13 @@
 
 **Wire frames:**
 
+_**Login page Wire frame:**_
 
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.3/Documentation/Login.wireframe.jpg)
+
+_**Home page Wire frame:**_
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.3/Documentation/Home.wireframe.jpg)
 
 **Procedure:**
 
