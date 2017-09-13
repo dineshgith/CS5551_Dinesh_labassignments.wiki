@@ -12,7 +12,7 @@
 
 **1. Create Login for the application:**
 
-OAuth 2.0 service provided by Google mail(gmail) is used in the application. This provides flexibility to the User for logging into the application using gmail credentials. Now the user don't need to create separate account and remember the credentials, his/her gmail credentials would work for the application and most portion of the web users will have a Google account.
+OAuth 2.0 service provided by Google mail(gmail) is used in the application. This provides flexibility to the User for logging into the application using gmail credentials. Now the user don't need to create separate account and remember the credentials, his/her gmail credentials would work for the application and good part is most portion of the web users will have a Google account.
 
 The login page will have provision to enter the application credentials. The on click Google Sign-in button will redirect user to gmail. See the image below for understanding.
 
