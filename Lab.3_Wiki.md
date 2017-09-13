@@ -4,9 +4,9 @@
 
 **Subject:** Create a Mashup Application with UI for searching videos and translating the search keyword.
 
-**Features:** Deployed Google mail Login for the application, YouTube and Google Translate API's using a single application.
+**Features:** Deployed Google mail Login for the application, YouTube and Yandex Translate API's using a single application.
 
-**Tools Used:** WebStorm-HTML5/CSS/JScript, BootStrap, YouTube_ Data API, Google Translate- Language translation API.
+**Tools Used:** WebStorm-HTML5/CSS/JScript, BootStrap, YouTube_ Data API, Yandex Translate- Language translation API.
 
 **Procedure:**
 
@@ -26,10 +26,17 @@ After successful login the user is navigated to the home page.
 
 **2. Home page:**
 
+The Homepage basically is a client side Mashup in our application its a Mashup of two API's i.e, YouTube for displaying the videos and Yandex for translating the keyword to a different language from the default Engish. 
+
 Search Field: The Home page will have a Search field for giving some keywords as input.
 Search Button: The on-click search button will display the videos as results for the given keyword. 
 Display Field: The empty display field will show the given keyword in different language we choose.
-Drop down selection: The selection menu will Drop  
+Drop down selection: The selection menu will Drop all the supported languages by Yandex API.
+Translate Button: The On-click Translate button will display the keyword in a language that we choose in the Drop down menu.
+
+ 
+
+
 
 
 
