@@ -45,6 +45,9 @@ I used the keyword ..... see the video results and the translation output field 
 SS4
 
 **Note:** The keyword can be anything that we use on regular YouTube, is supported by the application. The process prescribed by the YouTube and Yandex is followed for generating the API keys to get them work in the application. 
+
+The Source code related files are uploaded to the Source folder and screenshots used in the Documentation are uploaded to the Documentation folders respectively on GitHub.
+ 
  
 
 
