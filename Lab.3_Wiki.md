@@ -14,4 +14,23 @@
 
 OAuth 2.0 service provided by Google mail(gmail) is used in the application. This provides flexibility to the User for logging into the application using gmail credentials. Now the user don't need to create separate account and remember the credentials, his/her gmail credentials would work for the application and most portion of the web users will have a Google account.
 
-The login page will have provision to enter the application credentials   
+The login page will have provision to enter the application credentials. The on click Google Sign-in button will redirect user to gmail. See the image below for understanding.
+
+SS1
+
+The user have choice to choose the accounts if already used or try using a different account. See the below image supporting the description.
+
+SS2
+
+After successful login the user is navigated to the home page.
+
+**2. Home page:**
+
+Search Field: The Home page will have a Search field for giving some keywords as input.
+Search Button: The on-click search button will display the videos as results for the given keyword. 
+Display Field: The empty display field will show the given keyword in different language we choose.
+Drop down selection: The selection menu will Drop  
+
+
+
+ 
