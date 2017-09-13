@@ -28,11 +28,15 @@ After successful login the user is navigated to the home page.
 
 The Homepage basically is a client side Mashup in our application its a Mashup of two API's i.e, YouTube for displaying the videos and Yandex for translating the keyword to a different language from the default Engish. 
 
-Search Field: The Home page will have a Search field for giving some keywords as input.
-Search Button: The on-click search button will display the videos as results for the given keyword. 
-Display Field: The empty display field will show the given keyword in different language we choose.
-Drop down selection: The selection menu will Drop all the supported languages by Yandex API.
-Translate Button: The On-click Translate button will display the keyword in a language that we choose in the Drop down menu.
+**_Search Field:_** The Home page will have a Search field for giving some keywords as input.
+
+_**Search Button:**_ The on-click search button will display the videos as results for the given keyword. 
+
+_**Display Field:**_ The empty display field will show the given keyword in different language we choose.
+
+_**Drop down selection:**_ The selection menu will Drop all the supported languages by Yandex API.
+
+_**Translate Button**_: The On-click Translate button will display the keyword in a language that we choose in the Drop down menu.
 
  
 
