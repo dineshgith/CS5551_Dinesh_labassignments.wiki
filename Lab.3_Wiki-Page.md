@@ -26,7 +26,7 @@ SS2
 
 After successful login the user is navigated to the home page.
 
-**2. Home page:**
+**2. Home page and operations:**
 
 The Homepage basically is a client side Mashup in our application its a Mashup of two API's i.e, YouTube for displaying the videos and Yandex for translating the keyword to a different language from the default English. The fields and buttons on this page have different functions.
 
