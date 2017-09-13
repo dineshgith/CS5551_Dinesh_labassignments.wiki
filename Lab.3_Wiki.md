@@ -16,12 +16,12 @@ OAuth 2.0 service provided by Google mail(gmail) is used in the application. Thi
 
 The login page will have provision to enter the application credentials. The on click Google Sign-in button will redirect user to gmail. See the image below for understanding.
 
-_Screenshot showing the basic Login page:_
+**_Screenshot showing the basic Login page:_**
 SS1
 
 The user have choice to choose the accounts if already used or try using a different account. See the below image supporting the description.
 
-_Screenshot showing the gmail authentication:_ 
+**_Screenshot showing the gmail authentication:_** 
 SS2
 
 After successful login the user is navigated to the home page.
@@ -40,12 +40,12 @@ _**Drop down selection:**_ The selection menu will Drop all the supported langua
 
 _**Translate Button**_: The On-click Translate button will display the keyword on Display field in a language that we choose from the Drop down menu.
 
-_Screenshot showing the Home page:_
+**_Screenshot showing the Home page:_**
 SS3
 
 I used the keyword ..... see the video results and the translation output field displaying the same keyword in Hindi. See the attached image below for better understanding.
 
-_Screenshot showing the operations on Home page:_
+**_Screenshot showing the operations on Home page:_**
 SS4
 
 **Note:** The keyword can be anything that we use on regular YouTube, is supported by the application. The process prescribed by the YouTube and Yandex is followed for generating the API keys to get them work in the application. 
