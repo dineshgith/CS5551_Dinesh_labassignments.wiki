@@ -1,4 +1,4 @@
-**Title:** Documentation for Lab Assignment #2
+**Title:** Documentation for Lab Assignment #3
 
 **Name & Class ID:** Dinesh Tirumandyam #39
 
@@ -7,6 +7,10 @@
 **Features:** Deployed Google mail Login for the application, YouTube and Yandex Translate API's using a single application.
 
 **Tools Used:** WebStorm-HTML5/CSS/JScript, BootStrap, YouTube_ Data API, Yandex Translate- Language translation API.
+
+**Wire frames:**
+
+
 
 **Procedure:**
 
@@ -48,10 +52,13 @@ _**Translate Button**_: The On-click Translate button will display the keyword o
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.3/Documentation/homepage.JPG)
 
-I used the keyword ..... see the video results and the translation output field displaying the same keyword in Hindi. See the attached image below for better understanding.
+I used the keyword 'America's got talent' see the video results and the translation output field displaying the same keyword in Hindi. See the attached image below for better understanding.
 
 **_Screenshot showing the operations on Home page:_**
-SS4
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.3/Documentation/keywordsearch.JPG)
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.3/Documentation/translate.JPG)
 
 **Note:** The keyword can be anything that we use on regular YouTube, is supported by the application. The process prescribed by the YouTube and Yandex is followed for generating the API keys to get them work in the application. 
 
