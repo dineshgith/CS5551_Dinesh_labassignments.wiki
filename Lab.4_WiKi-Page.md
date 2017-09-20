@@ -6,7 +6,7 @@
 
 **Subject:** Create an Android Application that uses any API and OAuth service of social networking providers for Login. 
 
-**Features:** Login using Gmail, latest trending news updates, Good user interface to use on Android mobile phone.
+**Features:** Login using OAuth services, latest trending news updates, Good user interface to use on Android mobile phone.
 
 **Tools Used:** Android Studio, News API, Google mail OAuth service.
 
@@ -57,7 +57,7 @@ _**Screen shot:**_ Home page with trending news
 
 _**Screen shot:**_ Expanded news content on taping the screen
 
-https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.4/Documentation/Expanded.jpg
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.4/Documentation/Expanded.jpg)
 
 **4. UI/UX:** The UI is entirely designed on Android Studio. Application is finally deployed into Android mobile to test its expected functionality.
 
