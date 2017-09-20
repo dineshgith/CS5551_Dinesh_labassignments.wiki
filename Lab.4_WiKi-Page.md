@@ -14,7 +14,7 @@
 
 **1. Login and Registration:**
 
-I Android Studio for Designing and developing the login and Registration pages. 
+I used Android Studio for Designing and developing the login and Registration pages. 
 
 The login page has fields for taking Username and Password as inputs for entering into application. In addition if the user is new and wish to register the account then user can use the on-click Register button in the bottom, this will navigate user to the registration page where one can input all Personal information along with the credentials and sign up for a new account. See the mobile screenshots below for better under standing.
 
@@ -47,9 +47,18 @@ The application is built with Google Sign using its OAuth service. The Login pag
 **_Screenshot:_** Password for sign in 
 
 
-**Home Page- API:** 
+**3. Home Page- API:** 
 
-The Home page has all the trending news updates in a grid view. User can click on the news of one's own interest and expand to read all the news content. Here, the API used for fetching the trending results is the NEWS- API.  
+The Home page has all the trending news updates in a grid view. User can tap on the news of one's own interest and expand to read all the news content. Here, the API used for fetching the trending results is the NEWS- API.
+
+_**Screen shot:**_ Home page with trending news
+
+
+
+_**Screen shot:**_ Expanded news content on taping the screen
+
+
+  
 
 
 
