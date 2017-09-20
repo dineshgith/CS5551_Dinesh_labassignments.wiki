@@ -57,8 +57,9 @@ _**Screen shot:**_ Home page with trending news
 
 _**Screen shot:**_ Expanded news content on taping the screen
 
-**4. UI/UX:** The application is finally deployed into Android mobile to test the functionality of application.
+**4. UI/UX:** The UI is entirely designed on Android Studio. Application is finally deployed into Android mobile to test its expected functionality.
 
+**Note:** The Source code related files are uploaded to the Source folder and screenshots used in the Documentation are uploaded to the Documentation folders respectively on GitHub.
 
   
 
