@@ -20,19 +20,19 @@ The login page has fields for taking Username and Password as inputs for enterin
 
 _**Screenshot:**_ Login page
 
-
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.4/Documentation/Login.jpg)
 
 **_Screenshot:_** Login fields with user inputs.
 
-
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.4/Documentation/Login_input.jpg)
 
 **_Screenshot:_** Registration page
- 
 
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.4/Documentation/Register.jpg)
 
 **_Screenshot:_** Registration page with user information.
 
-
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.4/Documentation/Regi_inputs.jpg)
 
 **2. OAuth Login:**
 
@@ -53,9 +53,11 @@ The Home page has all the trending news updates in a grid view. User can tap on 
 
 _**Screen shot:**_ Home page with trending news
 
-
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.4/Documentation/Home.jpg)
 
 _**Screen shot:**_ Expanded news content on taping the screen
+
+https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.4/Documentation/Expanded.jpg
 
 **4. UI/UX:** The UI is entirely designed on Android Studio. Application is finally deployed into Android mobile to test its expected functionality.
 
