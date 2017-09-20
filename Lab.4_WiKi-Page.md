@@ -57,6 +57,8 @@ _**Screen shot:**_ Home page with trending news
 
 _**Screen shot:**_ Expanded news content on taping the screen
 
+**4. UI/UX:** The application is finally deployed into Android mobile to test the functionality of application.
+
 
   
 
