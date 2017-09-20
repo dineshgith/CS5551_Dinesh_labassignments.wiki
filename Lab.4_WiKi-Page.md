@@ -10,6 +10,16 @@
 
 **Tools Used:** Android Studio, News API, Google mail OAuth service.
 
+**Wire Frames:**
+
+_Login:_
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.4/Documentation/Login_Wireframe.jpg)
+
+_Registration:_
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.4/Documentation/Registration_Wireframe.jpg)
+
 **Procedure:** 
 
 **1. Login and Registration:**
