@@ -12,11 +12,11 @@
 
 **Wire Frames:**
 
-_Login:_
+**_Login:_**
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.4/Documentation/Login_Wireframe.jpg)
 
-_Registration:_
+**_Registration:_**
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.4/Documentation/Registration_Wireframe.jpg)
 
