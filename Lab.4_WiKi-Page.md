@@ -49,7 +49,7 @@ The application is built with Google Sign using its OAuth service. The Login pag
 
 **3. Home Page- API:** 
 
-The Home page has all the trending news updates in a grid view. User can tap on the news of one's own interest and expand to read all the news content. Here, the API used for fetching the trending results is the NEWS- API.
+The Home page has all the trending news updates in a grid view. User can tap on the news of one's own interest and expand to read all the news content. Here, the API used for fetching the trending results is the NEWS- API. See the screen shots below how the news on Earthquake in Central Mexico is trending and expanded to see the contents.
 
 _**Screen shot:**_ Home page with trending news
 
