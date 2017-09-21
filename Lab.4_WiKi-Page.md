@@ -48,15 +48,11 @@ _**Screenshot:**_ Login page
 
 The application is built with Google Sign using its OAuth service. The Login page is built with On-Click Google sign in button which will navigate user to the Google email, where user can choose account for login or use a new account. In the next step user is asked for password on successful sign in a Home page is displayed. See the mobile screenshots below for better understanding the description.
 
-**_Screenshot:_** Choosing the accounts
-
-![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.4/Documentation/Account.jpg)
-
-**_Screenshot:_** Adding new Account
+**_Screenshot:_** Signing in using an Account
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.4/Documentation/Account_Email.jpg)
 
-**_Screenshot:_** Password for sign in 
+**_Screenshot:_** Adding a different account
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.4/Documentation/Password.jpg)
 
