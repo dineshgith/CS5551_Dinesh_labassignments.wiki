@@ -18,13 +18,21 @@ On the home screen 'Click the button to upload' feature enables you to upload an
 
 **Screenshots:** Uploading a picture of office desk, laptop, work stuff on it.
 
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.5/Documentation/Screenshot_20170929-010630.jpg)
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.5/Documentation/Screenshot_20170929-010657.jpg)
+
 **2. Identify the captured image using clarifai API:**  
 
 Using the clarifai API for object recognition the uploaded image is identified and the list of objects is displayed. See the screenshot below supporting the description.
 
 **Screenshots:** Showing some of the objects identified.
 
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.5/Documentation/Screenshot_20170929-010702.jpg)
+
 **Scroll down:** For more objects.
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.5/Documentation/Screenshot_20170929-010832.jpg)
 
 **3. One-Click Shopping feature:** 
 
@@ -34,13 +42,19 @@ Out of the displayed objects choose any object of own interest, navigating to sh
 
 **_Result:_**
 
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.5/Documentation/Screenshot_20170929-010711.jpg)
+
 **_Action:_** Click on the object 'Technology'
 
 **_Result:_**
 
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.5/Documentation/Screenshot_20170929-010732.jpg)
+
 **_Action:_** Click on the object 'Internet'
 
 **_Result:_**
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.5/Documentation/Screenshot_20170929-010744.jpg)
 
 **4. UI/UX:** The UI is entirely designed and implemented on Android Studio. Application is finally deployed on Android mobile to test its expected functionality.
 
