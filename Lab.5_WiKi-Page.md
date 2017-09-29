@@ -16,29 +16,31 @@ Name & Class ID: Dinesh Tirumandyam #39
 
 On the home screen 'Click the button to upload' feature enables you to upload any picture of our desire, this on-click feature will redirect to the phone gallery to browse any picture and populate on the screen. See the screenshot below for better understanding.
 
-Screenshot: Uploaded an image with an office desk, laptop on it, work stuff
+Screenshot: Uploading a picture of office desk, laptop, work stuff on it.
 
 **2. Identify the captured image using clarifai API:**  
 
 Using the clarifai API for object recognition the uploaded image is identified and the list of objects is displayed. See the screenshot below supporting the description.
 
+**Screenshots:** Showing some of the objects identified.
+
+**Scroll down:** for more objects.
+
 **3. One-Click Shopping feature:** 
 
 Out of the displayed objects choose any object of own interest, navigating to shopping screen and find the closest shopping locations. See the screenshots below for understanding the Action and result.
 
-Screenshots: Showing some of the objects.
+**_Action:_** Click on the object 'Laptop'
 
+**_Result:_**
 
-Sroll down: for more objects.
+**_Action:_** Click on the object 'Technology'
 
-_Action:_ Click on the object 'Laptop'
-_Result:_
+**_Result:_**
 
-_Action:_ Click on the object 'Technology'
-_Result:_
+**_Action:_** Click on the object 'Internet'
 
-_Action:_ Click on the object 'Internet'
-_Result:_
+**_Result:_**
 
 
 
