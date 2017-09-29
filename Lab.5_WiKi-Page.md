@@ -16,7 +16,7 @@
 
 On the home screen 'Click the button to upload' feature enables you to upload any picture of our desire, this on-click feature will redirect to the phone gallery to browse any picture and populate on the screen. See the screenshot below for better understanding.
 
-Screenshot: Uploading a picture of office desk, laptop, work stuff on it.
+**Screenshots:** Uploading a picture of office desk, laptop, work stuff on it.
 
 **2. Identify the captured image using clarifai API:**  
 
