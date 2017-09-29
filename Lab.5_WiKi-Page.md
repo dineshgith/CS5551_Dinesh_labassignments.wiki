@@ -42,5 +42,9 @@ Out of the displayed objects choose any object of own interest, navigating to sh
 
 **_Result:_**
 
+**4. UI/UX:** The UI is entirely designed and implemented on Android Studio. Application is finally deployed on Android mobile to test its expected functionality.
+
+**Note:** The Source code related files are uploaded to the Source folder and screenshots used in the Documentation are uploaded to the Documentation folders on GitHub.
+
 
 
