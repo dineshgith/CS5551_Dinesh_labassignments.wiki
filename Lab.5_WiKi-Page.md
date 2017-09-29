@@ -10,7 +10,7 @@
 
 **Tools Used:** Android Studio, Clarifai API,  Four Square API.
 
-**Wire Frames:**
+**Procedure:**
 
 **1. Populating image by using Gallery:**
 
