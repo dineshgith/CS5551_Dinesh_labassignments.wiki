@@ -1,0 +1,37 @@
+**Application:** PICTURE MART
+
+**Task:** Documentation for Lab Assignment #5
+
+Name & Class ID: Dinesh Tirumandyam #39
+
+**Subject:** Create an Android Application that uses Clarifi API for image recognition and identify that object at nearest shopping locations.
+
+**Features:** Browse any picture from phone gallery, Good percentage matching and object recognition, good Android interface, one click shopping locations near by.
+
+**Tools Used:** Android Studio, Clarifai API,  Four Square API.
+
+**Wire Frames:**
+
+**Populating image by using Gallery:**
+
+On the home screen 'Click the button to upload' feature enables you to upload any picture of our desire, this on-click feature will redirect to the phone gallery to browse any picture and populate on the screen. See the screenshot below for better understanding.
+
+Screenshot: Uploaded an image with an office desk, laptop on it, work stuff
+
+**Identify the captured image using clarifai API:**  
+
+Using the clarifai API for object recognition the uploaded image is identified and the list of objects is displayed. See the screenshot below supporting the description.
+
+**One-Click Shopping feature:** 
+
+Out of the displayed objects choose any object of own interest, navigating to shopping screen and find the closest shopping locations. See the screenshots below for understanding the Action and result.
+
+Screenshots: Showing some of the objects.
+
+
+Sroll down: for more objects.
+
+_Action:_ Click on the object 'Laptop'
+_Result:_
+
+
