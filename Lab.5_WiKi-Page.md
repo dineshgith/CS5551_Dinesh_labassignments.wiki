@@ -2,7 +2,7 @@
 
 **Task:** Documentation for Lab Assignment #5
 
-Name & Class ID: Dinesh Tirumandyam #39
+**Name & Class ID:** Dinesh Tirumandyam #39
 
 **Subject:** Create an Android Application that uses Clarifi API for image recognition and identify that object at nearest shopping locations.
 
