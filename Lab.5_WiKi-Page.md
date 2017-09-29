@@ -4,7 +4,7 @@
 
 **Name & Class ID:** Dinesh Tirumandyam #39
 
-**Subject:** Create an Android Application that uses Clarifi API for image recognition and identify that object at nearest shopping locations.
+**Subject:** Create an Android Application that uses Clarifai API for image recognition and find the nearest shopping locations.
 
 **Features:** Browse any picture from phone gallery, Good percentage matching and object recognition, good Android interface, one click shopping locations near by.
 
@@ -28,7 +28,7 @@ Using the clarifai API for object recognition the uploaded image is identified a
 
 **3. One-Click Shopping feature:** 
 
-Out of the displayed objects choose any object of own interest, navigating to shopping screen and find the closest shopping locations. See the screenshots below for understanding the Action and result.
+Out of the displayed objects choose any object of own interest, navigating to shopping screen and find the closest shopping locations. I used Four Square API to add this Shopping feature. See the screenshots below for understanding the Result on Action.
 
 **_Action:_** Click on the object 'Laptop'
 
