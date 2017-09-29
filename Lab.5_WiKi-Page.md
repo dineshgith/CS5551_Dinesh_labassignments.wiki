@@ -24,7 +24,7 @@ Using the clarifai API for object recognition the uploaded image is identified a
 
 **Screenshots:** Showing some of the objects identified.
 
-**Scroll down:** for more objects.
+**Scroll down:** For more objects.
 
 **3. One-Click Shopping feature:** 
 
