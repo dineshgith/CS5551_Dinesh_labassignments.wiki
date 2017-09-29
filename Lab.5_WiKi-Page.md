@@ -20,6 +20,8 @@ On the home screen 'Click the button to upload' feature enables you to upload an
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.5/Documentation/Screenshot_20170929-010630.jpg)
 
+**Browsing for Pictures:**
+
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.5/Documentation/Screenshot_20170929-010657.jpg)
 
 **2. Identify the captured image using clarifai API:**  
