@@ -38,6 +38,8 @@ Note: The Source code related files are uploaded to the Source folder and screen
 
 **Test Case-> Description-> Expected Outcome -> Result**
 
+Search-> The Server response -> Display the results -> Pass
+
 Successful Home Page-> The user can access Home Page -> Pass
 
 Unsuccessful Home Page-> The user cannot access Home Page -> Invalid Home Page ->Pass
