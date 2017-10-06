@@ -33,3 +33,11 @@ _Screenshot:_ Results for the desired inputs
 **4. UI/UX:** The UI is entirely designed and implemented on Brackets. Application is finally deployed on Android mobile to test its expected functionality.
 
 Note: The Source code related files are uploaded to the Source folder and screenshots used in the Documentation are uploaded to the Documentation folders on GitHub.
+
+**5. Unit Testing:**
+
+**Test Case-> Description-> Expected Outcome -> Result**
+
+Successful Home Page-> The user can access Home Page -> Pass
+
+Unsuccessful Home Page-> The user cannot access Home Page -> Invalid Home Page ->Pass
