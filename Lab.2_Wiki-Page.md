@@ -2,7 +2,7 @@
 
 **Title:** Documentation for Lab Assignment #2
 
-**Name & Class ID:** Dinesh Tirumandyam #39 
+**Name & Class ID:** Dinesh T #39 
 
 **Subject:** Create an Application with UI for mapping the location and get Traffic Information.
 
