@@ -2,7 +2,7 @@
 
 **Task:** Documentation for Lab Assignment #4
 
-**Name & Class ID:** Dinesh Tirumandyam #39
+**Name & Class ID:** Dinesh T #39
 
 **Subject:** Create an Android Application that uses any API and OAuth service of social networking providers for Login. 
 
