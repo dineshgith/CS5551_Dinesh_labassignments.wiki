@@ -2,7 +2,7 @@
 
 Task: Documentation for Lab Assignment #6
 
-**Name & Class ID:** Dinesh Tirumandaym #39
+**Name & Class ID:** Dinesh T #39
 
 **Subject:** Create a Mash-Up Ionic Application that uses Four Square API for Location tracking and Google Search API for Food products.
 
