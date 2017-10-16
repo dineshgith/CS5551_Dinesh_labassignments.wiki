@@ -1,6 +1,6 @@
 **Title:** Documentation for Lab Assignment #3
 
-**Name & Class ID:** Dinesh Tirumandyam #39
+**Name & Class ID:** Dinesh T #39
 
 **Subject:** Create a Mashup Application with UI for searching videos and translating the search keyword.
 
