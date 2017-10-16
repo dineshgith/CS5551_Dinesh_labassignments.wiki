@@ -2,7 +2,7 @@
 
 **Task:** Documentation for Lab Assignment #5
 
-**Name & Class ID:** Dinesh Tirumandyam #39
+**Name & Class ID:** Dinesh T #39
 
 **Subject:** Create an Android Application that uses Clarifai API for image recognition and find the nearest shopping locations.
 
