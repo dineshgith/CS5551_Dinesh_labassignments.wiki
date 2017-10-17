@@ -12,3 +12,11 @@
 
 **Procedure:** 
 
+1. Main Page: The page provides provision for user Login and User Signup. This on-click buttons redirect users to Login page and Registration page respectively.
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.7/Documentation/index.JPG)
+
+
+
+   
+
