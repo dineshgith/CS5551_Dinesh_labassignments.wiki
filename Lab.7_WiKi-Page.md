@@ -16,6 +16,20 @@
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.7/Documentation/index.JPG)
 
+2. **User Login:** The Login page has fields for inputting the Username and Password.
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.7/Documentation/Login.JPG)
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.7/Documentation/login1.JPG)
+
+3.** user Registration:** The register page have provision for choosing the Name, Username and Password. The On-click Sign-Up button make user to create a new account.
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.7/Documentation/register.JPG)
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.7/Documentation/register1.JPG)
+
+
+
 
 
    
