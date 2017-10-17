@@ -34,7 +34,12 @@
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.7/Documentation/home1.JPG)
 
-**5. Plugin:** Splash 
+**5. Plugin:** Splash Plugin will blink the screen for a specific moment every time when user opens the application.
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.7/Documentation/spl.JPG)
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.7/Documentation/spl1.jpg)
+
 
 
 
