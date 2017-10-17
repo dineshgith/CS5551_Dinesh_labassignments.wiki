@@ -40,6 +40,8 @@
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.7/Documentation/spl1.jpg)
 
+**6. UI/UX:** The UI is entirely designed and implemented on Brackets. Application is finally deployed on Android mobile to test its expected functionality.
+
 
 
 
