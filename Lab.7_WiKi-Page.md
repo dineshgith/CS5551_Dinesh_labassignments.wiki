@@ -22,11 +22,19 @@
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.7/Documentation/login1.JPG)
 
-**3. user Registration:** The register page have provision for choosing the Name, Username and Password. The On-click Sign-Up button make user to create a new account.
+**3. User Registration:** The register page have provision for choosing the Name, Username and Password. The On-click Sign-Up button make user to create a new account.
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.7/Documentation/register.JPG)
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.7/Documentation/register1.JPG)
+
+**4. Home Page:** After successful Login to the Home page user can input Place and the Food of his interest. The on-click Find button will display the results relating to the search keywords.
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.7/Documentation/home.JPG) 
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.7/Documentation/home1.JPG)
+
+**5. Plugin:** Splash 
 
 
 
