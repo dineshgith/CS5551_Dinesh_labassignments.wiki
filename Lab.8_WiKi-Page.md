@@ -30,7 +30,11 @@ _**Results for keyword: Cake**_
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.8/Documentation/cake.JPG)
 
-**3. Server.js Console output:**
+**3. Server.js console output:**
+
+All the search keyword are displayed in the order of search we make.
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.8/Documentation/console.JPG)
+
+4. 
   
