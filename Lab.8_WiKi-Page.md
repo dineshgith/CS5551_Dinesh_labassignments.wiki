@@ -25,4 +25,8 @@ _**Input field:**_ _Food category_
 **2. Home Page:** The Home page displays the mashed up results for both Edamam's and Google Knowledge search API's. Assume I want to eat Chicken and searched for it the results looks as below.
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.8/Documentation/des.JPG)
+
+_**Results for keyword: Cake**_
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.8/Documentation/cake.JPG)
   
