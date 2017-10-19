@@ -36,7 +36,7 @@ All the search keyword are displayed in the order of search we make.
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.8/Documentation/console.JPG)
 
-4.  **UI/UX:** The UI is entirely designed and implemented on Web storm. Application is finally tested  for its expected functionality.
+**4. UI/UX:** The UI is entirely designed and implemented on Web storm. Application is finally tested  for its expected functionality.
 
 **5. How web service is useful for my project:** The main idea of my project is to find the Employee The web service is used to find the nutrition facts if someone is trying to find employee in the Food category. 
  
