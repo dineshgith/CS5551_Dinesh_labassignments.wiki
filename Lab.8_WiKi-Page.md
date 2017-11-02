@@ -2,8 +2,6 @@
 
 **Task:** Documentation for Lab Assignment #8
 
-**Name & Class ID:** Dinesh T #39
-
 **Subject & Use case:** Create a Mash-Up Application that uses Edamam's API for tracking the Nutrition and Google Knowledge Search API for Food Description. And developed a Use case for Foodies Diet control.
 
 **Features:** Application Compatibility on Web, Integrated results on single screen.
