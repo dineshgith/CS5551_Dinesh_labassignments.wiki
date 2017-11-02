@@ -2,8 +2,6 @@
 
 **Title:** Documentation for Lab Assignment #2
 
-**Name & Class ID:** Dinesh T #39 
-
 **Subject:** Create an Application with UI for mapping the location and get Traffic Information.
 
 **Features:** Auto Complete option for searching the Place, Provides information regarding Constructions, Incidents, Congestion, Events.
