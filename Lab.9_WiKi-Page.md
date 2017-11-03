@@ -44,7 +44,7 @@ If we want to remove some data from the DB we can perform that using the Delete 
 
  The UI is entirely designed and implemented on Web storm. Application is finally tested for its expected functionality.
 
-**Note: **The Source code related files are uploaded to the Source folder, screenshots used in the Documentation are uploaded to the Documentation folders respectively on GitHub.
+**Note:**The Source code related files are uploaded to the Source folder, screenshots used in the Documentation are uploaded to the Documentation folders respectively on GitHub.
 
 
 
