@@ -12,13 +12,13 @@
 
 **a. Smart watch:**
 
-1. Initially when the applications starts it will a screen for inputting the search item i.e, the favorite food item for the user.
+1. Initially when the applications starts a screen for inputting the search item i.e, the favorite food item for the user.
 
   _**Screenshot:**_ Initial screen
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/enter.JPG)
 
-2. When the field is filled with some content it shows suggestions for the user search and makes it a flexible search with no typos.
+2. When the field is filled with some content it shows suggestions for the user search and makes it flexible with no typos.
 
   _**Screenshot:**_ Search field and content
 
@@ -36,7 +36,7 @@
 
 **b. Mash Up application and Heroku deployment:**
 
-1. For the mash up application the Home screen has a search field and a on-click submit button for pushing the user request to the rest service.
+1. For the mash up application the Home page has a search field and a on-click submit button for pushing the user request to the rest service.
 
   _**Screen shot:**_ Home Page
 
@@ -53,11 +53,11 @@
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/Termi1.JPG)
 
-  _**Screen shot:**_ 
+  _**Screen shot:**_ (generated url). git master
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/termi2.JPG)
 
-  _**Screen shot:**_ (generated url). git master
+  _**Screen shot:**_ 
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/termi3.JPG)
 
@@ -69,6 +69,6 @@
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/termi5.JPG)
 
-4. **Application URL:** https://foodanddiet.herokuapp.com
+4. **Customized Application URL:** https://foodanddiet.herokuapp.com
 
 **Note:** The Source code related files are uploaded to the Source folder, screenshots used in the Documentation are uploaded to the Documentation folders respectively on GitHub.
