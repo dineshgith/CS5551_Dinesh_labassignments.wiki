@@ -45,7 +45,7 @@
 2. The search results of the Edmam's api- for Calories and Quantity of the food product. Knowledge search api- for description of the food product. The mashed up results are generated as a list and displayed.
 
   _**Screen shot:**_ Search results
-![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/homelocal.JPG)
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/mainlocal.JPG)
 
 3. For deploying the application on Heroku the project is built locally and pushed to the Heroku git for generating the url and giving user permissions. See the below screen shots for the procedure and commands used for deploying the application.
 
