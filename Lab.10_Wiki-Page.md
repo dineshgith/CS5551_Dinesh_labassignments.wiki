@@ -40,4 +40,28 @@ b. `Mash Up application and Heroku deployment:
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/homelocal.JPG)
 
-2. The search results are the mash up of the Edmam's- The Calories and Knowledge search api 
+2. The search results are the mash up of the Edmam's api- for Calories and Quantity of the food product. Knowledge search api- for description of the food product.
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/homelocal.JPG)
+
+3. For deploying the application on Heroku the project is built locally and pushed to the Heroku git for generating the url and giving user permissions. See the below screen shots for the procedure and commands used for deploying the application.
+
+Screen shot: 
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/Termi1.JPG)
+
+Screen shot: 
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/termi2.JPG)
+
+Screen shot: 
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/termi3.JPG)
+
+Screen shot: 
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/termi4.JPG)
+
+Screen shot: 
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/termi5.JPG)
