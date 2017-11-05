@@ -49,7 +49,7 @@
 
 3. For deploying the application on Heroku the project is built locally and pushed to the Heroku git for generating the url and giving user permissions. See the below screen shots for the procedure and commands used for deploying the application.
 
-  _**Screen shot:**_ 
+  _**Screen shot:**_  git init, git add, heroku login
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/Termi1.JPG)
 
@@ -57,7 +57,7 @@
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/termi2.JPG)
 
-  _**Screen shot:**_ 
+  _**Screen shot:**_ (generated url). git master
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/termi3.JPG)
 
@@ -69,4 +69,6 @@
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/termi5.JPG)
 
-4. Application URL: https://foodanddiet.herokuapp.com
+4. **Application URL:** https://foodanddiet.herokuapp.com
+
+**Note:** The Source code related files are uploaded to the Source folder, screenshots used in the Documentation are uploaded to the Documentation folders respectively on GitHub.
