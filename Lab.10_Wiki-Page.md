@@ -14,23 +14,23 @@
 
 1. Initially when the applications starts it will a screen for inputting the search item i.e, the favorite food item for the user.
 
-_**Screenshot:**_ Initial screen
+  _**Screenshot:**_ Initial screen
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/enter.JPG)
 
 2. When the field is filled with some content it shows suggestions for the user search and makes it a flexible search with no typos.
 
-_**Screenshot:**_ Search field and content
+  _**Screenshot:**_ Search field and content
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/contentfield.JPG)   
 
 3. After a successful attempt applications takes user to the main screen with the user input already searched and a submit button for displaying the description for the food product. This can be better understood from the screenshots below.
 
-_**Screen shot:**_ Application Main screen
+  _**Screen shot:**_ Application Main screen
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/main.JPG)
 
-_**Screen shot:**_ Attempt with the  search results
+  _**Screen shot:**_ Attempt with the  search results
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/display.JPG)
 
@@ -38,35 +38,35 @@ _**Screen shot:**_ Attempt with the  search results
 
 1. For the mash up application the Home screen has a search field and a on-click submit button for pushing the user request to the rest service.
 
-_**Screen shot:**_ Home Page
+  _**Screen shot:**_ Home Page
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/homelocal.JPG)
 
 2. The search results of the Edmam's api- for Calories and Quantity of the food product. Knowledge search api- for description of the food product. The mashed up results are generated as a list and displayed.
 
-_**Screen shot:**_ Search results
+  _**Screen shot:**_ Search results
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/homelocal.JPG)
 
 3. For deploying the application on Heroku the project is built locally and pushed to the Heroku git for generating the url and giving user permissions. See the below screen shots for the procedure and commands used for deploying the application.
 
-_**Screen shot:**_ 
+  _**Screen shot:**_ 
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/Termi1.JPG)
 
-_**Screen shot:**_ 
+  _**Screen shot:**_ 
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/termi2.JPG)
 
-_**Screen shot:**_ 
+  _**Screen shot:**_ 
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/termi3.JPG)
 
-_**Screen shot:**_ 
+  _**Screen shot:**_ 
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/termi4.JPG)
 
-_**Screen shot:**_ 
+  _**Screen shot:**_ 
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/termi5.JPG)
 
-4. Application URL: 
+4. Application URL: https://foodanddiet.herokuapp.com
