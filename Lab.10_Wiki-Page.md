@@ -33,3 +33,11 @@ Screen shot: Application Main screen
 Screen shot: Attempt with the  search results
 
 ![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/display.JPG)
+
+b. `Mash Up application and Heroku deployment:
+
+1. For the mash up application the Home screen has a search field and a on-click submit button for pushing the user request to the rest service.
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/homelocal.JPG)
+
+2. The search results are the mash up of the Edmam's- The Calories and Knowledge search api 
