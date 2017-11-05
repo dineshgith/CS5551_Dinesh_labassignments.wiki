@@ -16,3 +16,20 @@ a. Smart watch:
 
 Screenshot: Initial screen
 
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/enter.JPG)
+
+2. When the field is filled with some content it shows suggestions for the user search and makes it a flexible search with no typos.
+
+Screenshot: Search field and content
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/contentfield.JPG)   
+
+3. After a successful attempt applications takes user to the main screen with the user input already searched and a submit button for displaying the description for the food product. This can be better understood from the screenshots below.
+
+Screen shot: Application Main screen
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/main.JPG)
+
+Screen shot: Attempt with the  search results
+
+![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.10/Documentation/display.JPG)
