@@ -50,7 +50,6 @@ The application is built with Google Sign using its OAuth service. The Login pag
 
 **_Screenshot:_** Adding a different account
 
-![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.4/Documentation/Password.jpg)
 
 **3. Home Page- API:** 
 
