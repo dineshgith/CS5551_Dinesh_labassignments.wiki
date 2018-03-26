@@ -40,7 +40,6 @@ _**Screenshot:**_ Login page
 
 **_Screenshot:_** Registration page with user information.
 
-![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.4/Documentation/Regi_inputs.jpg)
 
 **2. OAuth Login:**
 
@@ -48,7 +47,6 @@ The application is built with Google Sign using its OAuth service. The Login pag
 
 **_Screenshot:_** Signing in using an Account
 
-![](https://github.com/dineshgith/CS5551_Dinesh_labassignments/blob/master/Lab.4/Documentation/Account_Email.jpg)
 
 **_Screenshot:_** Adding a different account
 
